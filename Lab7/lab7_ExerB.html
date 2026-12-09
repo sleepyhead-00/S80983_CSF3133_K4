@@ -27,8 +27,7 @@
         <!-- Banner with transparent text overlay -->
         <header id="home" class="banner">
 
-            <img src="fitness banner.jpg"
-                 alt="Student exercising together">
+            <img src="fitness banner.jpg" alt="Student exercising together">
 
             <div class="banner-text">
                 <h1>KampusFit Club</h1>
@@ -142,17 +141,14 @@
 
                     <label for="email">E-mail Address</label>
 
-                    <input type="email"
-                           id="email"
-                           placeholder="Enter your e-mail"
-                           required>
+                    <input type="email" id="email" placeholder="Enter your e-mail" required>
 
                     <label for="phone">Phone Number</label>
 
-                    <input type="tel"
-                           id="phone"
-                           placeholder="Enter your phone number"
-                           required>
+                    <input type="tel" id="phone" placeholder="Enter your phone number" 
+                    required pattern="[0-9]{10,11}"  maxlength="11" required>
+
+                    <small id="phoneError" class="error-message"></small>
 
                     <label for="activity">Preferred Activity</label>
 
