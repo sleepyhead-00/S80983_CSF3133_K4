@@ -1,0 +1,301 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Fixed vertical side navigation */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #172b1b;
+    padding: 20px;
+    z-index: 10;
+}
+
+.sidebar h2 {
+    color: #8be28b;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #4caf50;
+}
+
+/* Main content layout */
+.main-content {
+    margin-left: 200px;
+}
+
+/* Banner image and transparent overlay */
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    padding: 25px;
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+}
+
+.banner-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* General section styling */
+.section {
+    padding: 40px;
+    text-align: center;
+    scroll-margin-top: 20px;
+}
+
+.section h2 {
+    color: #245c32;
+    margin-bottom: 25px;
+}
+
+#about p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+/* Coach profile card */
+.profile-card {
+    background-color: white;
+    max-width: 400px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #4caf50;
+}
+
+.profile-card h3 {
+    color: #245c32;
+    margin-bottom: 5px;
+}
+
+.profile-card h4 {
+    color: #777;
+    margin-top: 5px;
+}
+
+.profile-card p {
+    line-height: 1.6;
+}
+
+/* Social media links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: #245c32;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: #4caf50;
+    text-decoration: underline;
+}
+
+/* Contact button */
+.contact-btn {
+    display: inline-block;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+.contact-btn:hover {
+    background-color: #245c32;
+}
+
+/* Form background image */
+.form-background {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)
+    ), url("fitness-form.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Progress bar */
+.progress-container {
+    background-color: #ddd;
+    height: 22px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    transition: width 0.3s;
+}
+
+#progressText {
+    font-weight: bold;
+}
+
+/* Membership form */
+#membershipForm {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+}
+
+#membershipForm label {
+    font-weight: bold;
+}
+
+#membershipForm input,
+#membershipForm select {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#membershipForm button {
+    background-color: #4caf50;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#membershipForm button:hover {
+    background-color: #245c32;
+}
+
+#formMessage {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #172b1b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive design for screens below 768px */
+@media screen and (max-width: 767px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .banner img {
+        height: 250px;
+    }
+
+    .banner-text {
+        width: 90%;
+        padding: 12px;
+    }
+
+    .banner-text h1 {
+        font-size: 24px;
+    }
+
+    .banner-text p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .form-background {
+        padding: 20px;
+    }
+
+    #membershipForm input,
+    #membershipForm select {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
